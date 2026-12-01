@@ -1,0 +1,660 @@
+{
+ "cap_nhat": "2026-12-01T15:50:46.425Z",
+ "shop": {
+  "ten": "NSHOP DIGITAL FABRICATION",
+  "zalo": "",
+  "ghi_chu": ""
+ },
+ "vat_lieu": [
+  {
+   "id": "MzY7YirUU0jD44LJ1p7t",
+   "hang": "Bambu Lab Lite",
+   "loai": "PLA",
+   "nhom": "PLA",
+   "mau": "Vàng cam",
+   "hex": "#feb639",
+   "tinh_trang": "nhieu",
+   "anh": "anh/MzY7YirUU0jD44LJ1p7t-cc7f11ebf0.jpg"
+  },
+  {
+   "id": "WnfcNUbQeM3XUXOdxXcp",
+   "hang": "Cailab",
+   "loai": "PLA",
+   "nhom": "PLA",
+   "mau": "Silk Gold",
+   "hex": "#ffe224",
+   "tinh_trang": "nhieu",
+   "anh": "anh/WnfcNUbQeM3XUXOdxXcp-38e99d88be.jpg"
+  },
+  {
+   "id": "KMWwePQD7ctOb9lKmSBJ",
+   "hang": "R3D",
+   "loai": "PLA",
+   "nhom": "PLA",
+   "mau": "Trắng matte",
+   "hex": "#ffffff",
+   "tinh_trang": "it",
+   "anh": "anh/KMWwePQD7ctOb9lKmSBJ-e525ab1379.jpg"
+  },
+  {
+   "id": "r8bR9nezuH2Iwt7UJg5X",
+   "hang": "Snapmaker",
+   "loai": "PLA",
+   "nhom": "PLA",
+   "mau": "Đen",
+   "hex": "#000000",
+   "tinh_trang": "it",
+   "anh": "anh/r8bR9nezuH2Iwt7UJg5X-d00b56c789.jpg"
+  },
+  {
+   "id": "AqJTLDOJ0hC5nWSMdFkq",
+   "hang": "Snapmaker",
+   "loai": "PLA",
+   "nhom": "PLA",
+   "mau": "Đỏ",
+   "hex": "#e52424",
+   "tinh_trang": "it",
+   "anh": "anh/AqJTLDOJ0hC5nWSMdFkq-602b940cac.jpg"
+  },
+  {
+   "id": "jaUOn7lfLLC8lckzxFDM",
+   "hang": "Snapmaker",
+   "loai": "PLA",
+   "nhom": "PLA",
+   "mau": "Trắng",
+   "hex": "#ffffff",
+   "tinh_trang": "it",
+   "anh": "anh/jaUOn7lfLLC8lckzxFDM-9729a83cd4.jpg"
+  },
+  {
+   "id": "jJkGUzQxVzUbwC0VJM9G",
+   "hang": "Snapmaker",
+   "loai": "PLA",
+   "nhom": "PLA",
+   "mau": "Vàng thường",
+   "hex": "#fed84d",
+   "tinh_trang": "it",
+   "anh": "anh/jJkGUzQxVzUbwC0VJM9G-9f0a2d28dd.jpg"
+  },
+  {
+   "id": "V85CGJtte37Xe9Uq4IqO",
+   "hang": "Tinmory",
+   "loai": "PLA",
+   "nhom": "PLA",
+   "mau": "Cam Hồng Matte",
+   "hex": "#f7976e",
+   "tinh_trang": "nhieu",
+   "anh": "anh/V85CGJtte37Xe9Uq4IqO-867a91bc0c.jpg"
+  },
+  {
+   "id": "qx591dpgCt7Ns7bv9xQf",
+   "hang": "Tinmory",
+   "loai": "PLA",
+   "nhom": "PLA",
+   "mau": "Cam Matte",
+   "hex": "#ffb042",
+   "tinh_trang": "co",
+   "anh": "anh/qx591dpgCt7Ns7bv9xQf-ba4cf6042d.jpg"
+  },
+  {
+   "id": "46LNnDKiTbogy4d7WTzX",
+   "hang": "Tinmory",
+   "loai": "PLA",
+   "nhom": "PLA",
+   "mau": "Hồng Matte",
+   "hex": "#fe9fb2",
+   "tinh_trang": "nhieu",
+   "anh": "anh/46LNnDKiTbogy4d7WTzX-e5d99d56e2.jpg"
+  },
+  {
+   "id": "6win0g9qg",
+   "hang": "Tinmory",
+   "loai": "PLA",
+   "nhom": "PLA",
+   "mau": "Xanh táo",
+   "hex": "#82e580",
+   "tinh_trang": "it",
+   "anh": "anh/6win0g9qg-bb37d3e488.jpg"
+  },
+  {
+   "id": "Bk1mxBUobkwdtuJ7m81s",
+   "hang": "Bambu Lab Basic",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Cam",
+   "hex": "#ff5900",
+   "tinh_trang": "co",
+   "anh": "anh/Bk1mxBUobkwdtuJ7m81s-d26c0a4426.jpg"
+  },
+  {
+   "id": "kPJJTFrkkBqWuqmdM1PF",
+   "hang": "Bambu Lab Basic",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Đen",
+   "hex": "#000000",
+   "tinh_trang": "nhieu",
+   "anh": "anh/kPJJTFrkkBqWuqmdM1PF-321ca3df77.jpg"
+  },
+  {
+   "id": "IkT9Z2klKKYcjgOoJukc",
+   "hang": "Bambu Lab Basic",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Skin tone",
+   "hex": "#eed9b5",
+   "tinh_trang": "co",
+   "anh": "anh/IkT9Z2klKKYcjgOoJukc-165d373898.jpg"
+  },
+  {
+   "id": "O9yPcQFQscttEbBVEMDK",
+   "hang": "Bambu Lab Basic",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Trắng",
+   "hex": "#ffffff",
+   "tinh_trang": "nhieu",
+   "anh": "anh/O9yPcQFQscttEbBVEMDK-884b3127ef.jpg"
+  },
+  {
+   "id": "PsArVoYrZBw28tyK01Pb",
+   "hang": "Bambu Lab Basic",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Vàng tươi",
+   "hex": "#fedb2a",
+   "tinh_trang": "it",
+   "anh": "anh/PsArVoYrZBw28tyK01Pb-c46d5c8a06.jpg"
+  },
+  {
+   "id": "dd241qrq8",
+   "hang": "Bambu Lab Basic",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Xám nhạt",
+   "hex": "#bec3ca",
+   "tinh_trang": "het",
+   "anh": "anh/dd241qrq8-156e9e7d99.jpg"
+  },
+  {
+   "id": "SSFvFBbLGo10Gf2JPsbv",
+   "hang": "Bambu Lab Basic",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Xanh blue đậm",
+   "hex": "#0050d1",
+   "tinh_trang": "het",
+   "anh": "anh/SSFvFBbLGo10Gf2JPsbv-7005c9b199.jpg"
+  },
+  {
+   "id": "G6bTK2rx7jbvvG4yJA9x",
+   "hang": "Bambu Lab Basic",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Xanh blue nhạt",
+   "hex": "#3b82f6",
+   "tinh_trang": "nhieu",
+   "anh": "anh/G6bTK2rx7jbvvG4yJA9x-faa6fc5111.jpg"
+  },
+  {
+   "id": "Neti9BMFzbABVRyBJj0o",
+   "hang": "Bambu Lab Basic",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Xanh lá",
+   "hex": "#45b548",
+   "tinh_trang": "nhieu",
+   "anh": "anh/Neti9BMFzbABVRyBJj0o-d4e542fb72.jpg"
+  },
+  {
+   "id": "RlkmUt7WycEDVeqfHBt0",
+   "hang": "Bambu Lab Basic",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Xanh lá thông",
+   "hex": "#0b4216",
+   "tinh_trang": "nhieu",
+   "anh": "anh/RlkmUt7WycEDVeqfHBt0-a0e87f5673.jpg"
+  },
+  {
+   "id": "YitDxiGmId3cLvmrlXbq",
+   "hang": "Cailab",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Đen",
+   "hex": "#000000",
+   "tinh_trang": "it",
+   "anh": "anh/YitDxiGmId3cLvmrlXbq-9a8889387b.jpg"
+  },
+  {
+   "id": "eCM7762DCey2vjWMAl0r",
+   "hang": "Cailab",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Trắng",
+   "hex": "#ffffff",
+   "tinh_trang": "nhieu",
+   "anh": "anh/eCM7762DCey2vjWMAl0r-e525ab1379.jpg"
+  },
+  {
+   "id": "43gvenw6q",
+   "hang": "Elegoo",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Cam tươi",
+   "hex": "#fe8534",
+   "tinh_trang": "it",
+   "anh": "anh/43gvenw6q-184e6fac13.jpg"
+  },
+  {
+   "id": "ls4rquq8x",
+   "hang": "Elegoo",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Skin tone",
+   "hex": "#f2eadf",
+   "tinh_trang": "nhieu",
+   "anh": "anh/ls4rquq8x-1bf321c8fa.jpg"
+  },
+  {
+   "id": "0u4t0k4xs",
+   "hang": "Elegoo",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Trắng",
+   "hex": "#ffffff",
+   "tinh_trang": "het",
+   "anh": "anh/0u4t0k4xs-9729a83cd4.jpg"
+  },
+  {
+   "id": "vXvUDx4pjYXynZZYYWCB",
+   "hang": "Elegoo",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Xám bạc",
+   "hex": "#949494",
+   "tinh_trang": "nhieu",
+   "anh": "anh/vXvUDx4pjYXynZZYYWCB-3f0f629a3d.jpg"
+  },
+  {
+   "id": "ZpswvDlXYHme2NR3LN5H",
+   "hang": "Elegoo",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Xám nhạt",
+   "hex": "#9c9c9c",
+   "tinh_trang": "nhieu",
+   "anh": "anh/ZpswvDlXYHme2NR3LN5H-dfbedf4b5d.jpg"
+  },
+  {
+   "id": "VQ0WvTqvBzf3O8wI4KGs",
+   "hang": "Kaaber",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Cam Matte",
+   "hex": "#ffb35c",
+   "tinh_trang": "nhieu",
+   "anh": "anh/VQ0WvTqvBzf3O8wI4KGs-cfdd460910.jpg"
+  },
+  {
+   "id": "TVEsfjjapTCcQO1BbDIY",
+   "hang": "Kaaber",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Đỏ Matte",
+   "hex": "#ec5555",
+   "tinh_trang": "nhieu",
+   "anh": "anh/TVEsfjjapTCcQO1BbDIY-dd9a5da857.jpg"
+  },
+  {
+   "id": "a5WIYBeIHCzdwvpR6AUk",
+   "hang": "Kaaber",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Hồng đào Gradient 2 sắc ",
+   "hex": "#ffe0ee",
+   "tinh_trang": "it",
+   "anh": "anh/a5WIYBeIHCzdwvpR6AUk-e5b6f3d6f8.jpg"
+  },
+  {
+   "id": "DNtBo5FXbdB831Z5bQdN",
+   "hang": "Kaaber",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Hồng Matte",
+   "hex": "#ffcce5",
+   "tinh_trang": "nhieu",
+   "anh": "anh/DNtBo5FXbdB831Z5bQdN-314bb9247a.jpg"
+  },
+  {
+   "id": "Z9dvMLuUbqr1e4IMd6Gs",
+   "hang": "Kaaber",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Lục nhạt Matte",
+   "hex": "#a7f6b0",
+   "tinh_trang": "nhieu",
+   "anh": "anh/Z9dvMLuUbqr1e4IMd6Gs-a21b33bf8d.jpg"
+  },
+  {
+   "id": "QqaoMteYyyIt3B0WJWrx",
+   "hang": "Kaaber",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Macha Matte",
+   "hex": "#8ab25c",
+   "tinh_trang": "nhieu",
+   "anh": "anh/QqaoMteYyyIt3B0WJWrx-679ba24d57.jpg"
+  },
+  {
+   "id": "eyvvb2mdo",
+   "hang": "Klight",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Đen",
+   "hex": "#000000",
+   "tinh_trang": "het",
+   "anh": "anh/eyvvb2mdo-d00b56c789.jpg"
+  },
+  {
+   "id": "47GKXcSmycv8i8Kgu8hP",
+   "hang": "Nextshapes",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Xanh blue đậm",
+   "hex": "#004ac2",
+   "tinh_trang": "it",
+   "anh": "anh/47GKXcSmycv8i8Kgu8hP-7005c9b199.jpg"
+  },
+  {
+   "id": "ruVsWGwu5e0N4BWngnm3",
+   "hang": "NextShapes",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Đen",
+   "hex": "#000000",
+   "tinh_trang": "nhieu",
+   "anh": "anh/ruVsWGwu5e0N4BWngnm3-9a8889387b.jpg"
+  },
+  {
+   "id": "riar8u6GRZsJfqBvEZAT",
+   "hang": "NextShapes",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Trắng",
+   "hex": "#ffffff",
+   "tinh_trang": "nhieu",
+   "anh": "anh/riar8u6GRZsJfqBvEZAT-e525ab1379.jpg"
+  },
+  {
+   "id": "vZlcLqCFefImXf2z9iQM",
+   "hang": "NextShapes",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Xanh mint",
+   "hex": "#8ce7ee",
+   "tinh_trang": "nhieu",
+   "anh": "anh/vZlcLqCFefImXf2z9iQM-2f01807375.jpg"
+  },
+  {
+   "id": "CMbmkV69jpZszbu0kemX",
+   "hang": "No name",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Cam đất",
+   "hex": "#f08842",
+   "tinh_trang": "het",
+   "anh": "anh/CMbmkV69jpZszbu0kemX-09e300e798.jpg"
+  },
+  {
+   "id": "4UHq19hYFBnWMvC5pzCA",
+   "hang": "No name",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Đen",
+   "hex": "#000000",
+   "tinh_trang": "nhieu",
+   "anh": "anh/4UHq19hYFBnWMvC5pzCA-9a8889387b.jpg"
+  },
+  {
+   "id": "2kI0yxYOTlCkN4VXxbcA",
+   "hang": "No name",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Skin tone",
+   "hex": "#ffe3cc",
+   "tinh_trang": "nhieu",
+   "anh": "anh/2kI0yxYOTlCkN4VXxbcA-12ef03b3d1.jpg"
+  },
+  {
+   "id": "2nsgocchDpUxCxIKHI0F",
+   "hang": "No name",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Tím đậm",
+   "hex": "#a634a8",
+   "tinh_trang": "nhieu",
+   "anh": "anh/2nsgocchDpUxCxIKHI0F-269f0b3709.jpg"
+  },
+  {
+   "id": "jGy1z3VG3ijNVsnt4wyA",
+   "hang": "No name",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Trong suốt",
+   "hex": "#ffffff",
+   "tinh_trang": "het",
+   "anh": "anh/jGy1z3VG3ijNVsnt4wyA-0e1bbd8ce7.jpg"
+  },
+  {
+   "id": "fGoDaANIUnjKxnSEkuJn",
+   "hang": "No name",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Xám ánh bạc",
+   "hex": "#8a8a8a",
+   "tinh_trang": "nhieu",
+   "anh": "anh/fGoDaANIUnjKxnSEkuJn-b9b6f519c5.jpg"
+  },
+  {
+   "id": "MTwvaFYr3ETSFy4VKzNY",
+   "hang": "No name",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Xám đậm",
+   "hex": "#595959",
+   "tinh_trang": "het",
+   "anh": "anh/MTwvaFYr3ETSFy4VKzNY-efcd98a29d.jpg"
+  },
+  {
+   "id": "3wj6ZhNXzFlO8VtXGJ3N",
+   "hang": "No name",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Xanh quân đội",
+   "hex": "#728a3d",
+   "tinh_trang": "nhieu",
+   "anh": "anh/3wj6ZhNXzFlO8VtXGJ3N-918212251b.jpg"
+  },
+  {
+   "id": "nv7qijxen",
+   "hang": "R3D",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Đỏ đậm",
+   "hex": "#eb0000",
+   "tinh_trang": "nhieu",
+   "anh": "anh/nv7qijxen-602b940cac.jpg"
+  },
+  {
+   "id": "1w8f4w0q2",
+   "hang": "R3D",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Trà sữa",
+   "hex": "#ceb38d",
+   "tinh_trang": "it",
+   "anh": "anh/1w8f4w0q2-c65967d429.jpg"
+  },
+  {
+   "id": "MklzZxbEUn40pK7ncBKw",
+   "hang": "R3D",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Xanh lá tre",
+   "hex": "#0e9035",
+   "tinh_trang": "het",
+   "anh": "anh/MklzZxbEUn40pK7ncBKw-24c2adce0a.jpg"
+  },
+  {
+   "id": "mt67jeavv",
+   "hang": "Tinmory",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Đỏ hồng huỳnh quang",
+   "hex": "#ff5c5c",
+   "tinh_trang": "nhieu",
+   "anh": "anh/mt67jeavv-2faac8df3d.jpg"
+  },
+  {
+   "id": "nyrytVqBGju3vwIB2KyI",
+   "hang": "Tinmory",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Giả đá",
+   "hex": "#c9c9c9",
+   "tinh_trang": "nhieu",
+   "anh": "anh/nyrytVqBGju3vwIB2KyI-a3e5c1afdc.jpg"
+  },
+  {
+   "id": "4DdVABh5gux1fxbK3Fot",
+   "hang": "Tinmory",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Tím oải hương",
+   "hex": "#d5a8e6",
+   "tinh_trang": "het",
+   "anh": "anh/4DdVABh5gux1fxbK3Fot-61e7529b7a.jpg"
+  },
+  {
+   "id": "pRJyTOlwAjRhG8mWH1vs",
+   "hang": "Tinmory",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Trắng matte",
+   "hex": "#ffffff",
+   "tinh_trang": "nhieu",
+   "anh": "anh/pRJyTOlwAjRhG8mWH1vs-9729a83cd4.jpg"
+  },
+  {
+   "id": "fJu6QrdUish7oNsYd2Gz",
+   "hang": "Tinmory",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Xanh da trời matte",
+   "hex": "#7cd7fe",
+   "tinh_trang": "het",
+   "anh": "anh/fJu6QrdUish7oNsYd2Gz-4ae0df18ad.jpg"
+  },
+  {
+   "id": "34bnmxa3z",
+   "hang": "Tinmory",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Xanh huỳnh quang",
+   "hex": "#00ed28",
+   "tinh_trang": "it",
+   "anh": "anh/34bnmxa3z-f80daa204f.jpg"
+  },
+  {
+   "id": "4tur41fq9",
+   "hang": "Tinmory",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Xanh makita",
+   "hex": "#00878a",
+   "tinh_trang": "it",
+   "anh": "anh/4tur41fq9-6dfd7d0d66.jpg"
+  },
+  {
+   "id": "l843D31YLoxAzN6Ixuvt",
+   "hang": "Tinmory",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Xanh metalic",
+   "hex": "#7dc733",
+   "tinh_trang": "nhieu",
+   "anh": "anh/l843D31YLoxAzN6Ixuvt-ef40bd61de.jpg"
+  },
+  {
+   "id": "aUYxos2dRnYmMuHQ8bhL",
+   "hang": "Tinmory",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Xanh xám matte",
+   "hex": "#86a0ca",
+   "tinh_trang": "nhieu",
+   "anh": "anh/aUYxos2dRnYmMuHQ8bhL-31d332d007.jpg"
+  },
+  {
+   "id": "S3DRFift4QeUyHJLNkHy",
+   "hang": "Tinmory",
+   "loai": "PETG-CF",
+   "nhom": "PETG",
+   "mau": "Xám đen",
+   "hex": "#212121",
+   "tinh_trang": "het",
+   "anh": "anh/S3DRFift4QeUyHJLNkHy-09955d5eda.jpg"
+  },
+  {
+   "id": "IoQ3eB6BnbEglmcfVaNX",
+   "hang": "Tinmory",
+   "loai": "PETG-CF",
+   "nhom": "PETG",
+   "mau": "Xanh navy",
+   "hex": "#31698c",
+   "tinh_trang": "het",
+   "anh": "anh/IoQ3eB6BnbEglmcfVaNX-82a31ef633.jpg"
+  },
+  {
+   "id": "osgf21n86",
+   "hang": "Tinmory",
+   "loai": "ABS",
+   "nhom": "ABS",
+   "mau": "Đen",
+   "hex": "#000000",
+   "tinh_trang": "nhieu",
+   "anh": "anh/osgf21n86-d00b56c789.jpg"
+  },
+  {
+   "id": "w8H1wtCKdRIr4pn6AQhI",
+   "hang": "Tinmory",
+   "loai": "ABS-CF",
+   "nhom": "ABS",
+   "mau": "Đen",
+   "hex": "#000000",
+   "tinh_trang": "nhieu",
+   "anh": "anh/w8H1wtCKdRIr4pn6AQhI-d044bde1d5.jpg"
+  },
+  {
+   "id": "e40620xov",
+   "hang": "Tinmory",
+   "loai": "ASA",
+   "nhom": "ASA",
+   "mau": "Xanh quân đội",
+   "hex": "#689c5e",
+   "tinh_trang": "it",
+   "anh": "anh/e40620xov-84405db772.jpg"
+  },
+  {
+   "id": "58fpv4a0v",
+   "hang": "Tinmory",
+   "loai": "TPU 95A",
+   "nhom": "TPU",
+   "mau": "Xám nhạt",
+   "hex": "#c2c6cb",
+   "tinh_trang": "nhieu",
+   "anh": "anh/58fpv4a0v-2a6237f11b.jpg"
+  }
+ ]
+}

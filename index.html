@@ -1,14 +1,43 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>3DNHANH - NSHOP STUDIO</title>
-    <link rel="icon" type="image/png" href="/3d-printing-filament.png">
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kho vật liệu in 3D</title>
+  <meta name="description" content="Các màu nhựa in 3D đang có tại xưởng – cập nhật theo kho thật.">
+  <meta name="theme-color" content="#f4f1ea">
+  <link rel="icon" href="bieu-tuong.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="dau">
+    <div class="dau-trong">
+      <img class="logo" src="bieu-tuong.svg" alt="" width="44" height="44">
+      <div class="ten">
+        <h1 id="ten-shop">Kho vật liệu in 3D</h1>
+        <p id="cap-nhat">Đang tải…</p>
+      </div>
+      <a id="zalo" class="nut-zalo" href="#" target="_blank" rel="noopener" hidden>Hỏi đặt in qua Zalo</a>
+    </div>
+  </header>
 
+  <main>
+    <section class="loc" aria-label="Lọc vật liệu">
+      <label class="tim">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7.5"/><path d="m20.5 20.5-4.2-4.2"/></svg>
+        <input id="tim" type="search" placeholder="Tìm màu, hãng, loại nhựa…" aria-label="Tìm vật liệu">
+      </label>
+      <div id="nhom" class="chip-ds" role="group" aria-label="Loại nhựa"></div>
+      <label class="con-hang"><input id="chi-con" type="checkbox" checked> Chỉ hiện màu còn hàng</label>
+    </section>
+    <div id="ds" aria-live="polite">
+      <div class="xuong"></div><div class="xuong"></div><div class="xuong"></div>
+    </div>
+  </main>
+
+  <footer class="chan">
+    <p>Tình trạng còn / hết lấy từ kho nhựa thật của xưởng. Màu thực tế có thể lệch nhẹ so với ảnh.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,20 +1,7 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Showroom vật liệu in 3D
 
-# Run and deploy your AI Studio app
+Trang tĩnh cho khách xem các màu nhựa đang có ở xưởng: https://vonambris-09.github.io/showroom-filament/
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/eeb0dd3d-7283-4b7c-b761-ec2bcb161f57
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- `index.html`, `app.js`, `style.css`: giao diện (không cần dựng, không dùng Firebase).
+- `du-lieu.json`, `anh/`: **do app Xưởng NSHOP (kho-nhua) tự dựng** từ danh sách vật liệu + số nhựa còn thật trong kho, rồi commit + push. Đừng sửa tay.
+- Dữ liệu công khai chỉ gồm hãng, loại, tên màu, mã màu, ảnh và tình trạng còn / sắp hết / hết – không có giá vốn, không có số gram chính xác.

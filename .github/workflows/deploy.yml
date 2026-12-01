@@ -1,9 +1,10 @@
-# .github/workflows/deploy.yml
+# Showroom là trang tĩnh (index.html + app.js + style.css + du-lieu.json + anh/), không cần dựng.
+# du-lieu.json và anh/ do app Xưởng NSHOP trên máy tính ở xưởng tự cập nhật rồi đẩy lên nhánh main.
 name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [ main ]
   workflow_dispatch:
 
 permissions:
@@ -11,27 +12,21 @@ permissions:
   pages: write
   id-token: write
 
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
 jobs:
-  build-and-deploy:
-    concurrency: ci-${{ github.ref }}
+  deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout 🛎️
-        uses: actions/checkout@v4
-
-      - name: Install and Build 🔧
-        run: |
-          npm install
-          npm run build
-
-      - name: Setup Pages ⚙️
-        uses: actions/configure-pages@v4
-
-      - name: Upload artifact 📦
-        uses: actions/upload-pages-artifact@v3
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v4
+      - uses: actions/upload-pages-artifact@v3
         with:
-          path: './dist'
-
-      - name: Deploy to GitHub Pages 🚀
-        id: deployment
+          path: '.'
+      - id: deployment
         uses: actions/deploy-pages@v4

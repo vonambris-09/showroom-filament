@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-02T06:03:58.259Z",
+ "cap_nhat": "2026-12-03T09:00:42.668Z",
  "shop": {
   "ten": "NSHOP DIGITAL FABRICATION",
   "zalo": "",
@@ -495,6 +495,16 @@
    "hex": "#ceb38d",
    "tinh_trang": "it",
    "anh": "anh/1w8f4w0q2-c65967d429.jpg"
+  },
+  {
+   "id": "8GvD49NYpsRPBptWnSqa",
+   "hang": "R3D",
+   "loai": "PETG",
+   "nhom": "PETG",
+   "mau": "Vàng",
+   "hex": "#ffd500",
+   "tinh_trang": "nhieu",
+   "anh": null
   },
   {
    "id": "MklzZxbEUn40pK7ncBKw",
